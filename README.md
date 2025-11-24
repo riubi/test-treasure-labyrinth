@@ -1,26 +1,16 @@
 # Treasure Labyrinth
 
-Text adventure game "Treasure Labyrinth" - explore rooms, solve puzzles, collect items, and find the treasure!
+Simple console text adventure. You walk through rooms, solve puzzles, collect items and look for the treasure.
 
-## Description
-
-Treasure Labyrinth is a simple console-based text game.
-
-## Installation
+## How to run
 
 ```bash
 make install
-```
-
-## Running
-
-```bash
 make project
 ```
 
-## Gameplay
+## Commands
 
-### Basic Commands
 
 - `go <direction>` or `<direction>` - Move in a direction (north/south/east/west)
 - `look` - Examine the current room
@@ -31,24 +21,22 @@ make project
 - `help` - Show available commands
 - `quit` - Exit the game
 
-### Game Demo
+## Demo
 
-// TODO
+[![asciicast](https://asciinema.org/a/MxBGTNzaom26KAyXYj73h1pwG.svg)](https://asciinema.org/a/MxBGTNzaom26KAyXYj73h1pwG)
 
-
-
-## Project Structure
+## Structure
 
 ```
 game/
-├── __init__.py          # Package initialization
-├── constants.py         # Game data (rooms, commands, constants)
-├── main.py              # Entry point and game loop
-├── player_actions.py    # Player-related functions
-└── utils.py             # Utility functions (room descriptions, puzzles, events)
+├── __init__.py
+├── constants.py         # rooms, commands, constants
+├── main.py              # entry point and game loop
+├── player_actions.py    # player actions
+└── utils.py             # room descriptions, puzzles, events
 ```
 
 ## Requirements
 
 - Python 3.9+
-- Poetry (for dependency management)
+- Poetry
